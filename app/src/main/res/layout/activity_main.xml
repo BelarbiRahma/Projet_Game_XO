@@ -1,0 +1,90 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+
+android:background="@drawable/xobg">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Welcome"
+        android:textColor="#FF69B4"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mode de Jeu :"
+        android:textSize="16sp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="12dp"/>
+
+    <RadioGroup
+        android:id="@+id/rg_game_mode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rb_player_vs_player"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Joueur vs Joueur"
+            android:checked="true"
+            android:layout_marginEnd="24dp"/>
+
+        <RadioButton
+            android:id="@+id/rb_player_vs_ai"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Joueur vs Ordinateur"/>
+    </RadioGroup>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:text="Combien de parties pour ce tournoi?" />
+
+    <EditText
+        android:id="@+id/et_total_games"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Ex: 5, 10, 15"
+        android:gravity="center"
+        android:maxLength="2"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btn_jouer"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Jouer (Go! 🚀)"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btn_principle"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Principe du jeu ❓"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btn_retrouver_scores"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Retrouver les scores du dernier tournoi 🏆"
+        android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>

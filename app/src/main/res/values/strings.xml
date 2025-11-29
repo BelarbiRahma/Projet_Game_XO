@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ProjetXO</string>
+    <string name="partie_counter_format">Partie %1$d/%2$d</string>
+    <string name="score_x_format">Score X: %d</string>
+    <string name="score_o_format">Score O: %d</string>
+    <string name="draws_format">Nul: %d</string>
+</resources>

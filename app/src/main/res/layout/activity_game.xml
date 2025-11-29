@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+
+    android:background="@drawable/xobg" >
+
+    <TextView
+        android:id="@+id/tv_partie_counter"
+        android:layout_width="191dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="@string/partie_counter_format"
+        android:textColor="#FF69B4"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tv_score_x"
+            android:layout_width="109dp"
+            android:layout_height="33dp"
+            android:layout_marginEnd="20dp"
+            android:text="@string/score_x_format"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_score_o"
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="20dp"
+            android:text="@string/score_o_format"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_draws"
+            android:layout_width="88dp"
+            android:layout_height="match_parent"
+            android:text="@string/draws_format"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/game_grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:columnCount="3"
+        android:padding="2dp"
+        android:rowCount="3">
+
+        <ImageButton
+            android:id="@+id/btn00"
+            style="@style/GridButtonStyle"
+            android:layout_width="133dp"
+            android:layout_height="117dp"
+            android:tag="00" />
+
+        <ImageButton
+            android:id="@+id/btn01"
+            style="@style/GridButtonStyle"
+            android:layout_width="125dp"
+            android:layout_height="114dp"
+            android:layout_row="0"
+            android:layout_column="1"
+            android:tag="01" />
+
+        <ImageButton
+            android:id="@+id/btn02"
+            style="@style/GridButtonStyle"
+            android:layout_width="119dp"
+            android:layout_height="111dp"
+            android:tag="02" />
+
+        <ImageButton
+            android:id="@+id/btn10"
+            style="@style/GridButtonStyle"
+            android:layout_width="127dp"
+            android:layout_height="112dp"
+            android:tag="10" />
+
+        <ImageButton
+            android:id="@+id/btn11"
+            style="@style/GridButtonStyle"
+            android:layout_width="123dp"
+            android:layout_height="112dp"
+            android:tag="11" />
+
+        <ImageButton
+            android:id="@+id/btn12"
+            style="@style/GridButtonStyle"
+            android:layout_width="120dp"
+            android:layout_height="108dp"
+            android:tag="12" />
+
+        <ImageButton
+            android:id="@+id/btn20"
+            style="@style/GridButtonStyle"
+            android:layout_width="126dp"
+            android:layout_height="107dp"
+            android:tag="20" />
+
+        <ImageButton
+            android:id="@+id/btn21"
+            style="@style/GridButtonStyle"
+            android:layout_width="125dp"
+            android:layout_height="108dp"
+            android:tag="21" />
+
+        <ImageButton
+            android:id="@+id/btn22"
+            style="@style/GridButtonStyle"
+            android:layout_width="120dp"
+            android:layout_height="105dp"
+            android:tag="22" />
+
+    </GridLayout>
+
+</LinearLayout>
